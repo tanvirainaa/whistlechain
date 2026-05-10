@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit these)
+.env
+frontend/.env
+blockchain/.env
+
+# Hardhat artifacts (auto-generated)
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain-types/
+
+# Vite build output
+frontend/dist/
+
+# Deployment info (contains contract address)
+frontend/public/deployments/
+
+# OS files
+.DS_Store
+Thumbs.db
